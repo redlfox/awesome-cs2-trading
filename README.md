@@ -79,6 +79,8 @@ Add a Steam Guard to your accounts on these programs doesn't require a phone num
 - [node-steam-market-fetcher](https://github.com/SnaBe/node-steam-market-fetcher) - A Node.js wrapper for the Steam Community Market API.
 - [woctezuma/steam-market: Find arbitrages on the Steam Market.](https://github.com/woctezuma/steam-market)
 - [Allyans3/steam-market-api-v2: Steam Market API v2 package](https://github.com/Allyans3/steam-market-api-v2)
+- [SkinsMoney-API-php](https://github.com/SkinsMoney/SkinsMoney-API-php) - PHP client for the SkinsMoney API (CS2 skin deposits and purchases).
+- [SkinsMoney-API-typescript](https://github.com/SkinsMoney/SkinsMoney-API-typescript) - Typed TypeScript/Node.js client for the SkinsMoney API (CS2 skin deposits and purchases).
 
 ### Investment Analysis
 
@@ -90,6 +92,7 @@ Add a Steam Guard to your accounts on these programs doesn't require a phone num
 - [CSTradeWebsite](https://github.com/PhanuphongSariten/CSTradeWebsite) - WebsiteAutomateSystemForCS - A website that collects product URL links, and can edit the URL links, including importing Dashboard data from product pages in Spreadsheets - written in Html
 - [csinvest-connector](https://github.com/softwerk-org/csinvest-connector)
 - [CSFairTrade](https://github.com/RaymondSWE/CS2-Marketplace) - Full-stack application enabling users to trade, sell, and buy in-game items from CS2 (Counter-Strike 2). Built with React, Framer Motion, Node.js, Express.js and MySQL. Features user authentication and Steam market integration
+- [SkinsMoney](https://skinsmoney.gg) - REST API for accepting CS2 skins as payment on your site and buying CS2 skins delivered to any Steam Trade URL. [API docs](https://doc.skinsmoney.gg)
 
 ### Others
 
