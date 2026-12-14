@@ -31,6 +31,7 @@ Add a Steam Guard to your accounts on these programs doesn't require a phone num
 
 - [SteamDT](https://steamdt.com/en) - SteamDT CS Skin Price Trends_CS2 Market Overview_CSGO Skin Market_CS Skin Index_CS2 Inventory Valuation
 - [CS2 Case Tracker](https://csgocasetracker.com) - Tracking the volume of CS2 cases unboxed.
+- [KnifeGlove.gg](https://knifeglove.gg) - Free browser-based 3D CS2 knife & glove combo generator with live CS.MONEY/CSFloat prices and no-login Steam inventory matching.
 - [SteamTradingSiteTracker-Data](https://github.com/EricZhu-42/SteamTradingSiteTracker-Data) - Data dumps for SteamTradingSiteTracker (www.iflow.work)
 - [cs2-marketplace-ids](https://github.com/ModestSerhat/cs2-marketplace-ids) - Many Item and Item Related IDs of CS2 items on buff163 and Youpin898.
 - [Steam item name ids](https://github.com/somespecialone/steam-item-name-ids) - 🧾 List of SteamMarket item name ids
