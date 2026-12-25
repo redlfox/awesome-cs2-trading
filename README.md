@@ -53,6 +53,7 @@ Add a Steam Guard to your accounts on these programs doesn't require a phone num
 - [CSGO Trader(extension)](https://github.com/gergelyszabo94/csgo-trader-extension) - CSGO Trader Browser Extension to help with CS:GO item trading, marketing and much more
 - [Steam inventory helper(extension)](https://steaminventoryhelper.com/) - Steam inventory helper is a free browser extension for Steam
 - [CSFloat Market Checker(extension)](https://github.com/csfloat/extension) - Shows the float value, paint seed, and more of Counter-Strike (CS:GO & CS2) items on the Steam Market or Inventories
+- [CS2 Float Scanner(extension)](https://cs2floatscanner.github.io/) - Filter Steam Community Market listings by float or paint seed and compare CS2 inventory items in Chrome.
 - [BetterFloat(extension)](https://github.com/GODrums/BetterFloat) - Enhance your website experience on 9+ CS2 skin markets
 - [Augmented Steam(extension)](https://github.com/IsThereAnyDeal/AugmentedSteam) - Augmented Steam is a browser extension by IsThereAnyDeal that improves your experience on the Steam platform by providing helpful information and tons of customization options.
 - [Steam Market Price Moving Average(userscript, Chinese Only)](https://greasyfork.org/en/scripts/491198-steam-%E5%B8%82%E5%9C%BA%E4%BB%B7%E6%A0%BC%E5%9D%87%E7%BA%BF) - Displays the moving average for any date on the historical transaction prices on the Steam market.
