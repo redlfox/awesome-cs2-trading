@@ -65,6 +65,7 @@ Add a Steam Guard to your accounts on these programs doesn't require a phone num
 - [steam.py](https://github.com/Gobot1234/steam.py) - An async python wrapper to interact with the Steam API and its CMs
 - [steampy](https://github.com/bukson/steampy) - A Steam trading library for python 3
 - [DoctorMcKay/node-globaloffensive: A Node.js module to connect to and interact with the CS2 game coordinator. Mostly used to get item data.](https://github.com/DoctorMcKay/node-globaloffensive)
+- [cs2.sh SDKs](https://github.com/open-mesa/cs2sh-sdks) - Clients for the [cs2.sh CS2 skin price API](https://cs2.sh/docs/introduction) in Python, TypeScript and Go.
 - [skinport.py](https://github.com/PaxxPatriot/skinport.py) - An API wrapper for the Skinport API written in Python.
 - [cs-float-scripts](https://github.com/JA-Marshall/cs-float-scripts) - library for interacting with the cs float api
 - [skinport](https://github.com/barnumbirr/skinport) - A Python wrapper around the Skinport API.
